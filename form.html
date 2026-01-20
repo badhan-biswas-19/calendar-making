@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+
+    <style>
+        nav{
+            display: flex;
+            justify-content: space-between;
+            background-color: burlywood;
+            box-shadow: 20px 20px;
+            
+        }
+          nav a{
+            text-decoration: none;
+         /* background-color: aquamarine; */
+         color: black;
+         
+          }
+          .login-form{
+            display: flex;
+            justify-content: center;
+            border: 10px solid tomato;
+           
+          }
+          .form{
+            display: flex;
+            flex-direction: column;
+            /* margin: 20px; */
+            width: 50%;
+            /* gap: 10px; */
+            border: 2px solid blueviolet;
+            /* margin: 30px 30px 30px 30px; */
+            justify-content: center;
+             
+        
+          }
+          .form input{
+         margin-top: 20px;
+          }
+          .form button{
+            background-color: rgb(230, 224, 219);
+            /* display: flex; */
+            color: rgb(133, 31, 211);
+             }
+             .image{
+                /* margin-top: 20px;
+                display: flex;
+                align-items: center; */
+                padding: 20px;
+             }
+
+             
+    </style>
+</head>
+<body>
+    <nav>
+        <div>
+        <a href="https://www.google.com/">You can search anything here</a>
+        <br>
+        <a href="https://www.wikipedia.org/">It's Wikepedia</a>
+        <br>
+        <a href="https://www.quora.com/">You can write blogs here</a>
+        <br>
+        <br>
+        </div>
+           <a href="">Login</a>
+        </nav>
+       <h4> Now you can put your mail here</h4> 
+        <!-- <br> -->
+        <section class="login-form">
+            <form class="form">
+            <h1>Please Login</h1>
+            <input type="email" placeholder="Your Mail" required>
+            <input type="Password" placeholder="Password" required>
+            <br>
+           <button>Login</button>
+        </form>
+        </section>
+
+        <div class="image">
+     <img src="my_photo.jpg" width="300" alt="">
+        </div>
+       
+
+        
+   
+</body>
+</html>
